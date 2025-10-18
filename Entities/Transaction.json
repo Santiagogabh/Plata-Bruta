@@ -1,0 +1,47 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "ingreso",
+        "gasto"
+      ],
+      "description": "Tipo de transacción"
+    },
+    "monto": {
+      "type": "number",
+      "description": "Monto en pesos colombianos"
+    },
+    "nombre": {
+      "type": "string",
+      "description": "Nombre de la transacción"
+    },
+    "fuente": {
+      "type": "string",
+      "description": "Fuente del ingreso o categoría del gasto"
+    },
+    "persona": {
+      "type": "string",
+      "description": "Nombre de la persona que registra"
+    },
+    "fecha": {
+      "type": "string",
+      "format": "date",
+      "description": "Fecha de la transacción"
+    },
+    "notas": {
+      "type": "string",
+      "description": "Notas adicionales"
+    }
+  },
+  "required": [
+    "tipo",
+    "monto",
+    "nombre",
+    "fuente",
+    "persona",
+    "fecha"
+  ]
+}
